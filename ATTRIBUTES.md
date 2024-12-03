@@ -1,4 +1,5 @@
 # TERMINI IMPORTANTI
+
 “**string”:** una qualsiasi frase, racchiusa tra due virgolette**id:** riportare l’id dell’entità in questione.
 
 **area:** jp, en, sp – l'uso di sp per indicare l’area ispanofona serve per evitare comunanze a livello di ricerca testuale.
