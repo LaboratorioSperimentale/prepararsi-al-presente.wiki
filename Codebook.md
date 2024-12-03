@@ -1,33 +1,4 @@
-<div title="header">
-	<table width="624" cellpadding="7" cellspacing="0">
-		<col width="9"/>
-		<col width="564"/>
-		<col width="9"/>
-		<tr valign="top">
-			<td width="9" height="6" style="border: none; padding: 0in"><p align="left" style="orphans: 2; widows: 2; margin-left: -0.08in; margin-bottom: 0in">
-				<br/>
 
-				</p>
-				<p align="left" style="orphans: 2; widows: 2; margin-left: -0.08in">
-				<br/>
-
-				</p>
-			</td>
-			<td width="564" style="border: none; padding: 0in"><p align="center" style="orphans: 2; widows: 2">
-				<font face="Aptos, serif"><font size="3" style="font-size: 12pt">GETTING
-				READY FOR THE PRESENT CODEBOOK</font></font></p>
-			</td>
-			<td width="9" style="border: none; padding: 0in"><p align="right" style="orphans: 2; widows: 2; margin-right: -0.08in">
-				<br/>
-
-				</p>
-			</td>
-		</tr>
-	</table>
-	<p style="line-height: 100%; margin-bottom: 0.46in"><br/>
-
-	</p>
-</div><p align="center" style="line-height: 116%; margin-bottom: 0.11in">
 <b>INTRODUCTION</b></p>
 <p align="justify" style="line-height: 116%; margin-bottom: 0.11in"><span style="font-weight: normal">This
 document constitutes the codebook for the corpus of dystopian works
@@ -134,30 +105,3 @@ model. </span>
 a third dimension should be considered, that of </span><b>direct
 consequences</b><span style="font-weight: normal">. </span>
 </p>
-<div title="footer">
-	<table width="624" cellpadding="7" cellspacing="0">
-		<col width="194"/>
-		<col width="194"/>
-		<col width="194"/>
-		<tr valign="top">
-			<td width="194" height="6" style="border: none; padding: 0in"><p align="left" style="orphans: 2; widows: 2; margin-left: -0.08in">
-				<br/>
-
-				</p>
-			</td>
-			<td width="194" style="border: none; padding: 0in"><p align="center" style="orphans: 2; widows: 2">
-				<br/>
-
-				</p>
-			</td>
-			<td width="194" style="border: none; padding: 0in"><p align="right" style="orphans: 2; widows: 2; margin-right: -0.08in">
-				<br/>
-
-				</p>
-			</td>
-		</tr>
-	</table>
-	<p style="line-height: 100%; margin-bottom: 0in"><br/>
-
-	</p>
-</div>
