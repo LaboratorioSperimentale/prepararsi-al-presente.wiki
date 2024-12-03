@@ -1,11 +1,18 @@
 # TERMINI IMPORTANTI
 “**string”:** una qualsiasi frase, racchiusa tra due virgolette**id:** riportare l’id dell’entità in questione.
+
 **area:** jp, en, sp – l'uso di sp per indicare l’area ispanofona serve per evitare comunanze a livello di ricerca testuale.
+
 **trigger_event:** sequenza di sottocampi come da codebook
+
 **aftermaths:** lista di tag da definire.
+
 **AUTHORS**
+
 **type:** o person o legal_entity. Distingue tra persone ed entità commerciali. Per le entità che fungono da pseudonimo per una sola persona verranno impiegati alias in seguito).
+
 **Headquarters (sottocampo di type):** “string” (si intende come sede legale, che provvede informazioni similari alla lingua principale di un autore)
+
 **identifies_as:** scelta tra CIS-m (persona binaria di sesso maschile; CIS-f (persona binaria di sesso femminile); NonB-m (persona nonbinaria di sesso maschile); NonB-f (persona nonbinaria di sesso femminile), NonB-v (persona nonbinaria di sesso variable, come risultato di transizioni, ermafroditismo ecc.)
 
 # WORKS
