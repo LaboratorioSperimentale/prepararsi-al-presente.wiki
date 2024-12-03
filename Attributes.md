@@ -1,21 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 24.2.6.2 (Linux)"/>
-	<meta name="author" content="Luca Paolo Bruno"/>
-	<meta name="created" content="2024-10-18T12:57:45"/>
-	<meta name="changedby" content="juan_scassa"/>
-	<meta name="changed" content="2024-11-19T13:03:29.169420900"/>
-	<meta name="AppVersion" content="16.0000"/>
-	<meta name="ContentTypeId" content="0x010100B0C8778BBEF5D141904E6C729FEF985C"/>
-	<style type="text/css">
-		@page { size: 8.5in 11in; margin: 1in }
-		p { line-height: 115%; text-align: left; orphans: 2; widows: 2; margin-bottom: 0.1in; direction: ltr; background: transparent }
-	</style>
-</head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><p style="line-height: 116%; margin-bottom: 0.11in">
+
 <b>Miniguida a termini importanti:</b></p>
 <p style="line-height: 100%; margin-bottom: 0in"><b>WORKS</b></p>
 <p style="line-height: 100%; margin-bottom: 0in">“<span lang="it-IT"><b>string”:
@@ -167,5 +150,3 @@ ermafroditismo ecc.)</span></p>
 </b><span style="font-weight: normal">Who, what, how, additional
 information</span></p>
 <p style="line-height: 116%; margin-bottom: 0.11in"><b>Trigger_Event_Aftermath:</b></p>
-</body>
-</html>
